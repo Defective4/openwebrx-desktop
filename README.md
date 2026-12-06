@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/openwebrx-desktop).  
+This repo will be removed from GitHub soon.  
 # OpenWebRX Desktop
 
 <img title="" src="./img/screen1.png" width="45%" alt="screen1">
